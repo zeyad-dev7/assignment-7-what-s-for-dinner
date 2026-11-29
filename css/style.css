@@ -1,0 +1,408 @@
+:root {
+  --color-red-50: oklch(97.1% 0.013 17.38);
+  --color-red-100: oklch(93.6% 0.032 17.717);
+  --color-red-500: oklch(63.7% 0.237 25.331);
+  --color-red-600: oklch(57.7% 0.245 27.325);
+  --color-red-800: oklch(44.4% 0.177 26.899);
+  --color-orange-50: oklch(98% 0.016 73.684);
+  --color-orange-100: oklch(95.4% 0.038 75.164);
+  --color-orange-200: oklch(90.1% 0.076 70.697);
+  --color-orange-300: oklch(83.7% 0.128 66.29);
+  --color-orange-500: oklch(70.5% 0.213 47.604);
+  --color-orange-600: oklch(64.6% 0.222 41.116);
+  --color-amber-50: oklch(98.7% 0.022 95.277);
+  --color-amber-400: oklch(82.8% 0.189 84.429);
+  --color-amber-600: oklch(66.6% 0.179 58.318);
+  --color-yellow-50: oklch(98.7% 0.026 102.212);
+  --color-yellow-100: oklch(97.3% 0.071 103.193);
+  --color-yellow-400: oklch(85.2% 0.199 91.936);
+  --color-yellow-600: oklch(68.1% 0.162 75.834);
+  --color-green-100: oklch(96.2% 0.044 156.743);
+  --color-green-600: oklch(62.7% 0.194 149.214);
+  --color-green-700: oklch(52.7% 0.154 150.069);
+  --color-blue-100: oklch(93.2% 0.032 255.585);
+  --color-blue-500: oklch(62.3% 0.214 259.815);
+  --color-blue-600: oklch(54.6% 0.245 262.881);
+  --color-blue-700: oklch(48.8% 0.243 264.376);
+  --color-pink-100: oklch(94.8% 0.028 342.258);
+  --color-pink-600: oklch(59.2% 0.249 0.584);
+  --color-gray-50: oklch(98.5% 0.002 247.839);
+  --color-gray-200: oklch(92.8% 0.006 264.531);
+  --color-gray-500: oklch(55.1% 0.027 264.364);
+  --color-gray-600: oklch(44.6% 0.03 256.802);
+  --color-gray-700: oklch(37.3% 0.034 259.733);
+  --color-gray-900: oklch(21% 0.034 264.665);
+}
+*,
+:after,
+:before {
+  border: 0 solid;
+}
+body {
+  font-family: system-ui, arial, roboto;
+  background: linear-gradient(to bottom right, var(--color-orange-50), var(--color-amber-50), var(--color-yellow-50));
+}
+ul {
+  margin-bottom: 0;
+  padding-left: 0;
+}
+#header {
+  border-bottom: 1px solid var(--color-orange-100);
+}
+.brand-icon-wrapper {
+  width: 3rem;
+  height: 3rem;
+  background: linear-gradient(to bottom right, var(--color-orange-500), var(--color-red-500));
+  margin-right: 0.75rem;
+}
+.brand-icon {
+  font-size: 1.25rem;
+  color: #fff;
+}
+.brand-title h1 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-gray-900);
+  margin: 0;
+}
+.brand-title p {
+  font-size: 0.75rem;
+  color: var(--color-gray-500);
+  margin: 0;
+}
+.navbar-toggler {
+  border: 0;
+  padding: 0;
+  font-size: 1.5rem;
+  color: var(--color-gray-600);
+  transition: color 0.15s;
+}
+.navbar-toggler:hover {
+  color: var(--color-orange-600);
+}
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+.navbar-nav {
+  border-top: 1px solid var(--color-orange-100);
+}
+.navbar-nav button {
+  color: var(--color-gray-600);
+  transition: color 0.15s;
+  background-color: transparent;
+}
+.navbar-nav button img {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  border: 2px solid var(--color-orange-300);
+  margin-right: 0.5rem;
+}
+.navbar-nav button:hover {
+  color: var(--color-orange-600);
+}
+.navbar-nav-icons {
+  font-size: 1.25rem;
+}
+/*-------------------------------------------------------------------------*/
+
+section {
+  /* margin-bottom: 2rem; */
+  border: 1px solid var(--color-orange-100);
+}
+.image-wrapper {
+  height: 400px;
+}
+.recipe-rating {
+  top: 1.5rem;
+  left: 1.5rem;
+}
+.fa-star {
+  color: var(--color-yellow-400);
+  font-size: 0.875rem;
+  margin-right: 0.5rem;
+}
+#rating-average {
+  font-weight: 600;
+  color: var(--color-gray-900);
+  font-size: 0.875rem;
+  margin-right: 0.5rem;
+}
+#rating-quantity {
+  color: var(--color-gray-500);
+  font-size: 0.75rem;
+}
+.recipe-stats-container {
+  bottom: 1.5rem;
+  left: 1.5rem;
+  right: 1.5rem;
+  background-color: oklch(100% 0.00011 271.152 / 0.95);
+  padding: 0.75rem;
+}
+.recipe-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.fa-clock {
+  color: var(--color-orange-500);
+  font-size: 1.125rem;
+}
+.fa-fire-burner {
+  color: var(--color-red-500);
+  font-size: 1.125rem;
+}
+.fa-users {
+  color: var(--color-blue-500);
+  font-size: 1.125rem;
+}
+.recipe-stats-info {
+  font-size: 0.75rem;
+  color: var(--color-gray-500);
+  margin-bottom: 0;
+}
+#prep-time-display,
+#cook-time-display,
+#servings-display {
+  font-weight: 700;
+  color: var(--color-gray-900);
+  font-size: 0.875rem;
+  margin-bottom: 0;
+}
+#difficulty-badge,
+#category-badge {
+  padding-inline: 0.75rem;
+  padding-block: 0.25rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+#difficulty-badge {
+  background-color: var(--color-green-100);
+  color: var(--color-green-700);
+  margin-right: 0.75rem;
+}
+#category-badge {
+  background-color: var(--color-blue-100);
+  color: var(--color-blue-700);
+}
+#recipe-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-gray-900);
+  margin-bottom: 0.5rem;
+}
+#recipe-description {
+  font-size: 0.875rem;
+  color: var(--color-gray-600);
+  margin-bottom: 0;
+}
+.save-share-btns {
+  order: -1;
+}
+.save-share-btns button {
+  width: 3rem;
+  height: 3rem;
+  background-color: var(--color-orange-100);
+  color: var(--color-orange-600);
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+}
+.save-share-btns button:hover {
+  background-color: var(--color-orange-200);
+}
+#time-warning {
+  background-color: var(--color-red-50);
+  border-left: 4px solid var(--color-red-500);
+}
+.fa-triangle-exclamation {
+  color: var(--color-red-500);
+  font-size: 1.25rem;
+  margin-right: 0.75rem;
+}
+.warning-info p:first-child {
+  font-weight: 600;
+  color: var(--color-red-800);
+  font-size: 0.875rem;
+  margin: 0;
+}
+.warning-info p:last-child {
+  font-size: 0.75rem;
+  color: var(--color-red-600);
+  margin: 0;
+}
+.tabs {
+  border-bottom: 1px solid var(--color-gray-200);
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+.tab-button {
+  border: 2px solid transparent;
+  font-size: 0.75rem;
+  white-space: nowrap;
+  color: var(--color-gray-500);
+  background-color: transparent;
+}
+.tab-button:hover {
+  color: var(--color-gray-700);
+}
+.tab-button.active {
+  border-bottom: 2px solid var(--color-orange-600);
+  color: var(--color-orange-600);
+}
+.meal-tab-content {
+  height: 350px;
+}
+.ingredients-list-content div {
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: var(--color-orange-500);
+  font-size: 0.75rem;
+  margin-top: 0.125rem;
+  margin-right: 0.75rem;
+}
+.ingredients-list-content span {
+  color: var(--color-gray-700);
+}
+.instructions-list-content div {
+  width: 3rem;
+  height: 3rem;
+  background-color: var(--color-orange-500);
+  font-size: 1.25rem;
+}
+.instructions-list-content p {
+  flex: 1;
+  padding-top: 0.5rem;
+  color: var(--color-gray-700);
+}
+.nutritions-value {
+  font-weight: 700;
+  color: var(--color-gray-900);
+}
+.nutrition-name div {
+  width: 2.5rem;
+  height: 2.5rem;
+
+  margin-right: 0.75rem;
+}
+.nutrition-name span {
+  color: var(--color-gray-700);
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+.tips-container {
+  background-color: var(--color-amber-50);
+  border-left: 4px solid var(--color-amber-400);
+}
+.fa-circle-check {
+  color: var(--color-amber-600);
+  font-size: 1.25rem;
+  margin-right: 0.75rem;
+  margin-top: 0.25rem;
+}
+.tips-container p {
+  color: var(--color-gray-700);
+  margin: 0;
+}
+.try-another-btn-container {
+  display: flex;
+  align-items: center;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-gray-200);
+}
+#try-another-btn {
+  background: linear-gradient(to right, var(--color-orange-500), var(--color-red-500));
+  color: #fff;
+  padding-inline: 1rem;
+  padding-block: 0.5rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  box-shadow: 0 10px 15px -3px #0000001a 0 4px 6px -4px #0000001a;
+  font-size: 0.875rem;
+  transition: all 0.15s;
+}
+#try-another-btn:hover {
+  background: linear-gradient(to right, var(--color-orange-600), var(--color-red-600));
+  box-shadow: 0 20px 25px -5px #0000001a 0 8px 10px -6px #0000001a;
+  transform: scale(105%);
+}
+/*-----------------------------------------------------------------------*/
+@media (min-width: 768px) {
+  .brand-title h1 {
+    font-size: 1.5rem;
+  }
+  .brand-title p {
+    font-size: 0.875rem;
+  }
+  .navbar-nav {
+    border: 0;
+  }
+  .navbar-nav button img {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+  .fa-star {
+    font-size: 1rem;
+  }
+  #rating-average {
+    font-size: 1rem;
+  }
+  #rating-quantity {
+    font-size: 0.875rem;
+  }
+  .fa-clock,
+  .fa-fire-burner,
+  .fa-users {
+    font-size: 1.5rem;
+  }
+  .recipe-stats-info {
+    font-size: 0.875rem;
+  }
+  #prep-time-display,
+  #cook-time-display,
+  #servings-display {
+    font-size: 1rem;
+  }
+  #recipe-name {
+    font-size: 2.25rem;
+  }
+  #recipe-description {
+    font-size: 1.125rem;
+  }
+  .warning-info p:first-child {
+    font-size: 1rem;
+  }
+  .warning-info p:last-child {
+    font-size: 0.875rem;
+  }
+  #try-another-btn {
+    padding-inline: 1.5rem;
+    padding-block: 0.75rem;
+    font-size: 1rem;
+  }
+  .nutritions-value {
+    font-size: 1.25rem;
+  }
+  .nutrition-name span {
+    font-size: 1rem;
+  }
+  .tab-button {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .wrapper {
+    height: 750px;
+  }
+  .image-wrapper {
+    height: 100%;
+  }
+}

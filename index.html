@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Whats for dinner</title>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav id="header" class="navbar navbar-expand-md py-3 shadow-sm bg-white sticky-top">
+      <div class="container-xl px-4">
+        <!-- navbar brand -->
+        <div class="d-flex align-items-center">
+          <div class="brand-icon-wrapper rounded-circle d-flex align-items-center justify-content-center shadow-lg"><i class="fa-solid fa-utensils brand-icon"></i></div>
+
+          <div class="brand-title">
+            <h1>What's For Dinner</h1>
+            <p>Your daily meal inspiration</p>
+          </div>
+        </div>
+
+        <!-- navbar collapse button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- navbar content -->
+        <div class="collapse navbar-collapse justify-content-md-end" id="navbarNav">
+          <div class="navbar-nav py-3 py-md-0 mt-3 mt-md-0 px-0">
+            <button class="d-flex align-items-center mb-3 mb-md-0 me-3 px-0"><i class="fa-solid fa-bookmark me-2 me-md-0 navbar-nav-icons"></i> <span class="d-inline d-md-none">Saved Recipes</span></button>
+            <button class="d-flex align-items-center mb-3 mb-md-0 me-3 px-0"><i class="fa-solid fa-clock-rotate-left me-2 me-md-0 navbar-nav-icons"></i> <span class="d-inline d-md-none">Recent</span></button>
+            <button class="d-flex align-items-center mb-3 mb-md-0 me-3 px-0"><i class="fa-solid fa-gear me-2 me-md-0 navbar-nav-icons"></i> <span class="d-inline d-md-none">Settings</span></button>
+            <button class="d-flex align-items-center px-0"><img src="images/avatar-4 (1).jpg" alt="." /> <span class="d-inline d-md-none">Profile</span></button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main-content" class="container-xl px-4 py-5">
+      <section id="recipe-display-section" class="bg-white rounded-4 shadow-lg overflow-hidden">
+        <div class="wrapper row g-0">
+          <div class="image-wrapper col-lg-5 overflow-hidden position-relative">
+            <img src="images/recipe-1.avif" alt="." class="w-100 h-100 object-fit-cover" />
+
+            <div class="recipe-rating d-flex align-items-center position-absolute bg-white rounded-pill px-3 py-2 shadow-lg">
+              <i class="fa-solid fa-star"></i>
+
+              <span id="rating-average">4.6</span>
+
+              <span id="rating-quantity">(289 reviews)</span>
+            </div>
+
+            <div class="recipe-stats-container text-center position-absolute rounded-4 shadow-lg p-md-4">
+              <div class="recipe-stats-grid text-center">
+                <div>
+                  <i class="fa-solid fa-clock"></i>
+
+                  <p class="recipe-stats-info">Prep Time</p>
+
+                  <p id="prep-time-display">20 min</p>
+                </div>
+
+                <div>
+                  <i class="fa-solid fa-fire-burner"></i>
+
+                  <p class="recipe-stats-info">Cook Time</p>
+
+                  <p id="cook-time-display">30 min</p>
+                </div>
+
+                <div>
+                  <i class="fa-solid fa-users"></i>
+
+                  <p class="recipe-stats-info">Servings</p>
+
+                  <p id="servings-display">4 people</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-wrapper p-3 p-lg-5 col-lg-7 h-100 overflow-y-auto">
+            <div class="d-flex flex-column flex-md-row g-4 align-items-start justify-content-between mb-4">
+              <div>
+                <div class="d-flex align-items-center mb-2">
+                  <span id="difficulty-badge">Easy</span>
+                  <span id="category-badge">Asian</span>
+                </div>
+
+                <h3 id="recipe-name">Vegetable Curry</h3>
+
+                <p id="recipe-description">Hearty vegetarian curry with coconut milk</p>
+              </div>
+
+              <div class="save-share-btns order-md-0 align-self-end align-self-md-center d-flex">
+                <button class="me-2"><i class="fa-solid fa-bookmark"></i></button>
+
+                <button><i class="fa-solid fa-share-nodes"></i></button>
+              </div>
+            </div>
+
+            <div id="time-warning" class="d-flex align-items-center p-3 rounded mb-4">
+              <i class="fa-solid fa-triangle-exclamation"></i>
+
+              <div class="warning-info">
+                <p>Extended Preparation Time</p>
+
+                <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+              </div>
+            </div>
+
+            <nav>
+              <div class="tabs" id="nav-tab" role="tablist">
+                <button class="tab-button active pb-2 fw-semibold d-flex align-items-center justify-content-center" id="nav-home-tab" data-bs-toggle="tab" data-bs-target="#nav-home" type="button" role="tab" aria-controls="nav-home" aria-selected="true"><i class="fa-solid fa-list-check me-1 me-md-2 flex-shrink-0"></i> Ingredients</button>
+                <button class="tab-button pb-2 fw-semibold d-flex align-items-center justify-content-center" id="nav-profile-tab" data-bs-toggle="tab" data-bs-target="#nav-profile" type="button" role="tab" aria-controls="nav-profile" aria-selected="false"><i class="fa-solid fa-book-open me-1 me-md-2 flex-shrink-0"></i> Instructions</button>
+                <button class="tab-button pb-2 fw-semibold d-flex align-items-center justify-content-center" id="nav-contact-tab" data-bs-toggle="tab" data-bs-target="#nav-contact" type="button" role="tab" aria-controls="nav-contact" aria-selected="false"><i class="fa-solid fa-chart-pie me-1 me-md-2 flex-shrink-0"></i> Nutrition</button>
+                <button class="tab-button pb-2 fw-semibold d-flex align-items-center justify-content-center" id="nav-notprofile-tab" data-bs-toggle="tab" data-bs-target="#nav-notprofile" type="button" role="tab" aria-controls="nav-notprofile" aria-selected="false"><i class="fa-solid fa-lightbulb me-1 me-md-2 flex-shrink-0"></i> Chef's Tips</button>
+              </div>
+            </nav>
+
+            <div class="tab-content" id="nav-tabContent">
+              <div class="tab-pane fade active show" id="nav-home" role="tabpanel" aria-labelledby="nav-home-tab" tabindex="0">
+                <div id="ingredients-tab" class="meal-tab-content overflow-y-auto">
+                  <div class="rounded-4 p-4" style="background: linear-gradient(to bottom right, var(--color-orange-50), var(--color-amber-50))">
+                    <ul id="ingredients-list">
+                      <li class="ingredients-list-content d-flex align-items-start mb-3">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center text-white fw-bold flex-shrink-0">1</div>
+                        <span>1 cup quinoa</span>
+                      </li>
+
+                      <li class="ingredients-list-content d-flex align-items-start mb-3">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center text-white fw-bold flex-shrink-0">2</div>
+                        <span>Cherry tomatoes, halved</span>
+                      </li>
+
+                      <li class="ingredients-list-content d-flex align-items-start mb-3">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center text-white fw-bold flex-shrink-0">3</div>
+                        <span>Cucumber, diced</span>
+                      </li>
+
+                      <li class="ingredients-list-content d-flex align-items-start mb-3">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center text-white fw-bold flex-shrink-0">4</div>
+                        <span>Red onion, sliced</span>
+                      </li>
+
+                      <li class="ingredients-list-content d-flex align-items-start mb-3">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center text-white fw-bold flex-shrink-0">5</div>
+                        <span>Kalamata olives</span>
+                      </li>
+
+                      <li class="ingredients-list-content d-flex align-items-start mb-3">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center text-white fw-bold flex-shrink-0">6</div>
+                        <span>Feta cheese, crumbled</span>
+                      </li>
+
+                      <li class="ingredients-list-content d-flex align-items-start mb-3">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center text-white fw-bold flex-shrink-0">7</div>
+                        <span>Fresh parsley</span>
+                      </li>
+
+                      <li class="ingredients-list-content d-flex align-items-start">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center text-white fw-bold flex-shrink-0">8</div>
+                        <span>Tahini dressing</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-pane fade" id="nav-profile" role="tabpanel" aria-labelledby="nav-profile-tab" tabindex="0">
+                <div id="instructions-tab" class="meal-tab-content overflow-y-auto">
+                  <div id="instructions-list">
+                    <div class="instructions-list-content d-flex align-items-start mb-4">
+                      <div class="rounded-4 d-flex align-items-center justify-content-center text-white fw-bold me-3 flex-shrink-0">1</div>
+                      <p>Rinse quinoa thoroughly. Cook according to package directions, usually 15 minutes.</p>
+                    </div>
+
+                    <div class="instructions-list-content d-flex align-items-start mb-4">
+                      <div class="rounded-4 d-flex align-items-center justify-content-center text-white fw-bold me-3 flex-shrink-0">2</div>
+                      <p>While quinoa cooks, prepare all vegetables and set aside.</p>
+                    </div>
+
+                    <div class="instructions-list-content d-flex align-items-start mb-4">
+                      <div class="rounded-4 d-flex align-items-center justify-content-center text-white fw-bold me-3 flex-shrink-0">3</div>
+                      <p>For tahini dressing: mix tahini, lemon juice, garlic, and water until smooth.</p>
+                    </div>
+
+                    <div class="instructions-list-content d-flex align-items-start mb-4">
+                      <div class="rounded-4 d-flex align-items-center justify-content-center text-white fw-bold me-3 flex-shrink-0">4</div>
+                      <p>Fluff cooked quinoa with a fork and let cool slightly.</p>
+                    </div>
+
+                    <div class="instructions-list-content d-flex align-items-start mb-4">
+                      <div class="rounded-4 d-flex align-items-center justify-content-center text-white fw-bold me-3 flex-shrink-0">5</div>
+                      <p>Arrange quinoa in bowls. Top with tomatoes, cucumber, onion, and olives.</p>
+                    </div>
+
+                    <div class="instructions-list-content d-flex align-items-start">
+                      <div class="rounded-4 d-flex align-items-center justify-content-center text-white fw-bold me-3 flex-shrink-0">6</div>
+                      <p>Sprinkle with feta cheese and fresh parsley. Drizzle with tahini dressing.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-pane fade" id="nav-contact" role="tabpanel" aria-labelledby="nav-contact-tab" tabindex="0">
+                <div id="nutrition-tab" class="meal-tab-content">
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <div class="d-flex align-items-center justify-content-between p-3 rounded-4" style="background-color: var(--color-gray-50)">
+                        <div class="nutrition-name d-flex align-items-center">
+                          <div class="rounded d-flex align-items-center justify-content-center" style="background-color: var(--color-orange-100)"><i class="fa-solid fa-fire" style="color: oklch(64.6% 0.222 41.116)"></i></div>
+
+                          <span>Calories</span>
+                        </div>
+
+                        <span id="calories-value" class="nutritions-value">480 kcal</span>
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <div class="d-flex align-items-center justify-content-between p-3 rounded-4" style="background-color: var(--color-gray-50)">
+                        <div class="nutrition-name d-flex align-items-center">
+                          <div class="rounded d-flex align-items-center justify-content-center" style="background-color: var(--color-blue-100)"><i class="fa-solid fa-dumbbell" style="color: oklch(54.6% 0.245 262.881)"></i></div>
+
+                          <span>Protein</span>
+                        </div>
+
+                        <span id="protein-value" class="nutritions-value">18g</span>
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <div class="d-flex align-items-center justify-content-between p-3 rounded-4" style="background-color: var(--color-gray-50)">
+                        <div class="nutrition-name d-flex align-items-center">
+                          <div class="rounded d-flex align-items-center justify-content-center" style="background-color: var(--color-yellow-100)"><i class="fa-solid fa-wheat-awn" style="color: oklch(68.1% 0.162 75.834)"></i></div>
+
+                          <span>Carbohydrates</span>
+                        </div>
+
+                        <span id="carbs-value" class="nutritions-value">58g</span>
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <div class="d-flex align-items-center justify-content-between p-3 rounded-4" style="background-color: var(--color-gray-50)">
+                        <div class="nutrition-name d-flex align-items-center">
+                          <div class="rounded d-flex align-items-center justify-content-center" style="background-color: var(--color-red-100)"><i class="fa-solid fa-droplet" style="color: oklch(57.7% 0.245 27.325)"></i></div>
+
+                          <span>Fat</span>
+                        </div>
+
+                        <span id="fat-value" class="nutritions-value">20g</span>
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <div class="d-flex align-items-center justify-content-between p-3 rounded-4" style="background-color: var(--color-gray-50)">
+                        <div class="nutrition-name d-flex align-items-center">
+                          <div class="rounded d-flex align-items-center justify-content-center" style="background-color: var(--color-green-100)"><i class="fa-solid fa-seedling" style="color: oklch(62.7% 0.194 149.214)"></i></div>
+
+                          <span>Fiber</span>
+                        </div>
+
+                        <span id="fiber-value" class="nutritions-value">10g</span>
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <div class="d-flex align-items-center justify-content-between p-3 rounded-4" style="background-color: var(--color-gray-50)">
+                        <div class="nutrition-name d-flex align-items-center">
+                          <div class="rounded d-flex align-items-center justify-content-center" style="background-color: var(--color-pink-100)"><i class="fa-solid fa-cube" style="color: oklch(59.2% 0.249 0.584)"></i></div>
+
+                          <span>Sodium</span>
+                        </div>
+
+                        <span id="sodium-value" class="nutritions-value">540mg</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-pane fade" id="nav-notprofile" role="tabpanel" aria-labelledby="nav-notprofile-tab" tabindex="0">
+                <div id="tips-tab" class="meal-tab-content overflow-y-auto">
+                  <div id="tips-list">
+                    <div class="tips-container d-flex align-items-start p-4 rounded-4 mb-3">
+                      <i class="fa-solid fa-circle-check"></i>
+
+                      <p>Rinse quinoa well to remove bitter coating</p>
+                    </div>
+
+                    <div class="tips-container d-flex align-items-start p-4 rounded-4 mb-3">
+                      <i class="fa-solid fa-circle-check"></i>
+
+                      <p>Let quinoa cool before adding fresh ingredients</p>
+                    </div>
+
+                    <div class="tips-container d-flex align-items-start p-4 rounded-4 mb-3">
+                      <i class="fa-solid fa-circle-check"></i>
+
+                      <p>Make extra tahini dressing - it keeps well in the fridge</p>
+                    </div>
+
+                    <div class="tips-container d-flex align-items-start p-4 rounded-4 mb-3">
+                      <i class="fa-solid fa-circle-check"></i>
+
+                      <p>Add grilled chicken or chickpeas for extra protein</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="try-another-btn-container">
+              <button id="try-another-btn"><i class="fa-solid fa-rotate"></i> Try Another Recipe</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/all.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
